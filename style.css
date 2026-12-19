@@ -1,0 +1,135 @@
+:root {
+--bg-cream: #F6F0E2;
+--text-rose: #B5736E;
+--text-rose-dark: #8E514C;
+--stone-light: #C6BEB8;
+--stone-mid: #ABA39D;
+--stone-dark: #7A726D;
+--outline: #2B2623;
+}
+
+body {
+background-color: var(--bg-cream);
+color: var(--text-rose);
+font-family: 'Inter', sans-serif;
+overflow-x: hidden;
+margin: 0;
+}
+
+/* Subtle paper texture overlay */
+.paper-grain {
+position: fixed;
+inset: 0;
+pointer-events: none;
+opacity: 0.04;
+z-index: 50;
+background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* Typography & Links */
+.meta-text {
+font-size: clamp(0.75rem, 1.1vw, 0.95rem);
+line-height: 1.4;
+letter-spacing: -0.01em;
+color: var(--text-rose);
+}
+
+.category-link {
+position: relative;
+transition: color 0.25s ease, transform 0.25s ease;
+cursor: pointer;
+}
+
+.category-link::after {
+content: '';
+position: absolute;
+bottom: -4px;
+left: 0;
+width: 100%;
+height: 2px;
+background-color: var(--text-rose-dark);
+transform: scaleX(0);
+transform-origin: center;
+transition: transform 0.25s ease;
+border-radius: 2px;
+}
+
+.category-link:hover {
+color: var(--text-rose-dark);
+transform: translateY(-2px);
+}
+
+.category-link:hover::after {
+transform: scaleX(1);
+}
+
+/* SVG Animation Classes */
+.stone-letter {
+transform-box: fill-box;
+transform-origin: center bottom;
+transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.3s ease;
+cursor: pointer;
+}
+
+.stone-letter:hover {
+transform: translateY(-10px) rotate(var(--hover-rot, -2deg)) scale(1.03);
+filter: drop-shadow(0 12px 10px rgba(43, 38, 35, 0.15));
+}
+
+.squirrel-group {
+transform-box: fill-box;
+transform-origin: center bottom;
+animation: squirrelBob 4s ease-in-out infinite;
+}
+
+.squirrel-tail {
+transform-box: fill-box;
+transform-origin: 85% 85%;
+animation: tailWag 3.2s ease-in-out infinite;
+}
+
+.vine-sway {
+transform-box: fill-box;
+transform-origin: top center;
+animation: vineGentleSway 5s ease-in-out infinite;
+}
+
+.girl-group {
+transform-box: fill-box;
+transform-origin: center bottom;
+animation: subtleBreathe 4.5s ease-in-out infinite;
+}
+
+@keyframes squirrelBob {
+0%, 100% { transform: translateY(0); }
+50% { transform: translateY(-3px); }
+}
+
+@keyframes tailWag {
+0%, 100% { transform: rotate(0deg); }
+50% { transform: rotate(6deg); }
+}
+
+@keyframes vineGentleSway {
+0%, 100% { transform: rotate(-1.5deg); }
+50% { transform: rotate(2deg); }
+}
+
+@keyframes subtleBreathe {
+0%, 100% { transform: scaleY(1); }
+50% { transform: scaleY(1.015); }
+}
+
+/* Entrance animation */
+.fade-up {
+opacity: 0;
+transform: translateY(18px);
+animation: fadeUpAnim 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes fadeUpAnim {
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}

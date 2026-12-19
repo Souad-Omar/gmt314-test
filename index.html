@@ -3,10 +3,224 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GMT314</title>
-    <link rel="shortcut icon" href="favicon.ico" type="assets/logo.jpg">
+    <title>Sumaiyah Siddiqui — Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Fredoka -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <h1>GMT314</h1>
+<body class="min-h-screen flex flex-col justify-between relative selection:bg-[#B5736E] selection:text-[#F6F0E2]">
+
+    <!-- Subtle Grain Overlay -->
+    <div class="paper-grain"></div>
+
+    <!-- Main Hero Section -->
+    <main class="w-full min-h-screen flex flex-col justify-between px-6 sm:px-10 md:px-16 py-8 md:py-12 max-w-[1440px] mx-auto relative z-10">
+
+        <!-- Top Header / Metadata -->
+        <header class="w-full flex justify-between items-start fade-up" style="animation-delay: 0.1s;">
+            <div class="meta-text text-left">
+                <p class="font-medium text-[#8E514C]">Sumaiyah Siddiqui</p>
+                <p>Multidisciplinary Designer</p>
+            </div>
+            <div class="meta-text text-right">
+                <p class="font-medium text-[#8E514C]">2022–2026</p>
+                <p class="tracking-wide">PORTFOLIO</p>
+            </div>
+        </header>
+
+        <!-- Center Illustrated Hero Artwork -->
+        <section id="hero-stage" class="w-full flex items-center justify-center my-6 md:my-2 fade-up" style="animation-delay: 0.25s;">
+            <svg id="portfolio-svg" viewBox="0 0 1100 500" class="w-full max-w-[1050px] h-auto overflow-visible" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn stone PORTFOLIO illustration with a designer holding up the letters and a squirrel climbing the O.">
+                <defs>
+                    <!-- Stone Gradients -->
+                    <linearGradient id="stoneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#D2CBC5" />
+                        <stop offset="55%" stop-color="#B7AEA8" />
+                        <stop offset="100%" stop-color="#8A817B" />
+                    </linearGradient>
+
+                    <linearGradient id="stoneHighlight" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#EAE4DE" stop-opacity="0.85" />
+                        <stop offset="100%" stop-color="#B7AEA8" stop-opacity="0" />
+                    </linearGradient>
+
+                    <!-- Squirrel Fur Gradient -->
+                    <linearGradient id="squirrelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#D6622B" />
+                        <stop offset="60%" stop-color="#B4461B" />
+                        <stop offset="100%" stop-color="#822B0D" />
+                    </linearGradient>
+
+                    <!-- Hand-drawn Filter -->
+                    <filter id="sketchShadow" x="-10%" y="-10%" width="120%" height="120%">
+                        <feDropShadow dx="2" dy="4" stdDeviation="2" flood-color="#2B2623" flood-opacity="0.12" />
+                    </filter>
+                </defs>
+
+                <!-- GRASS TUFTS (Ground Layer) -->
+                <g stroke="#79A342" stroke-width="3" stroke-linecap="round" fill="none">
+                    <path d="M85,388 Q80,378 75,375 M90,388 Q92,377 96,374 M120,390 Q116,381 112,379" />
+                    <path d="M275,390 Q272,380 268,376 M280,390 Q284,378 289,375" />
+                    <path d="M350,390 Q346,382 342,379 M520,388 Q524,379 529,377" />
+                    <path d="M680,390 Q676,381 671,378 M685,390 Q690,379 696,376" />
+                    <path d="M860,390 Q855,380 850,377 M940,390 Q945,379 952,377 M970,390 Q967,382 962,380" />
+                </g>
+
+                <!-- TOP ROW: P - O - R - T - F - O -->
+
+                <!-- Letter P -->
+                <g class="stone-letter" style="--hover-rot: -3deg;" filter="url(#sketchShadow)">
+                    <path d="M108,82 L208,76 Q256,78 258,136 Q256,192 204,198 L162,202 L162,272 L106,274 Z" fill="url(#stoneGrad)" stroke="#2B2623" stroke-width="5" stroke-linejoin="round" />
+                    <path d="M162,122 L198,120 Q212,122 212,138 Q212,155 196,158 L162,160 Z" fill="#F6F0E2" stroke="#2B2623" stroke-width="4.5" stroke-linejoin="round" />
+                    <path d="M116,92 L198,86 M118,98 L118,260" stroke="url(#stoneHighlight)" stroke-width="5" stroke-linecap="round" />
+                    <path d="M126,118 L142,124 M134,218 L152,226 M228,170 L216,162" stroke="#2B2623" stroke-width="2.5" stroke-linecap="round" opacity="0.6" />
+                </g>
+
+                <!-- Letter O (Top Left) -->
+                <g class="stone-letter" style="--hover-rot: 2deg;" filter="url(#sketchShadow)">
+                    <path d="M338,76 Q426,74 432,174 Q432,272 342,276 Q252,274 252,174 Q252,78 338,76 Z" fill="url(#stoneGrad)" stroke="#2B2623" stroke-width="5" stroke-linejoin="round" />
+                    <path d="M342,128 Q376,128 378,174 Q376,222 342,224 Q306,222 306,174 Q306,128 342,128 Z" fill="#F6F0E2" stroke="#2B2623" stroke-width="4.5" stroke-linejoin="round" />
+                    <path d="M286,104 Q336,84 388,106" stroke="url(#stoneHighlight)" stroke-width="6" stroke-linecap="round" fill="none" />
+                    <path d="M276,165 L292,168 M394,212 L412,204 M340,248 L345,264" stroke="#2B2623" stroke-width="2.5" stroke-linecap="round" opacity="0.6" />
+                </g>
+
+                <!-- Letter R -->
+                <g class="stone-letter" style="--hover-rot: -2deg;" filter="url(#sketchShadow)">
+                    <path d="M446,82 L542,76 Q590,82 588,136 Q586,172 552,184 L594,268 L534,274 L504,196 L496,196 L496,274 L444,272 Z" fill="url(#stoneGrad)" stroke="#2B2623" stroke-width="5" stroke-linejoin="round" />
+                    <path d="M498,120 L530,120 Q544,122 544,136 Q544,152 528,154 L498,156 Z" fill="#F6F0E2" stroke="#2B2623" stroke-width="4.5" stroke-linejoin="round" />
+                    <path d="M456,92 L532,88 M456,104 L456,258" stroke="url(#stoneHighlight)" stroke-width="5" stroke-linecap="round" />
+                    <path d="M518,218 L536,222 M468,176 L484,180" stroke="#2B2623" stroke-width="2.5" stroke-linecap="round" opacity="0.6" />
+                </g>
+
+                <!-- Letter T -->
+                <g class="stone-letter" style="--hover-rot: 2.5deg;" filter="url(#sketchShadow)">
+                    <path d="M594,84 L734,76 L732,128 L688,132 L686,274 L636,272 L638,134 L594,132 Z" fill="url(#stoneGrad)" stroke="#2B2623" stroke-width="5" stroke-linejoin="round" />
+                    <path d="M604,94 L722,88" stroke="url(#stoneHighlight)" stroke-width="6" stroke-linecap="round" />
+                    <path d="M652,158 L670,164 M648,224 L666,218" stroke="#2B2623" stroke-width="2.5" stroke-linecap="round" opacity="0.6" />
+                </g>
+
+                <!-- Letter F -->
+                <g class="stone-letter" style="--hover-rot: -2deg;" filter="url(#sketchShadow)">
+                    <path d="M744,82 L866,76 L862,126 L798,128 L798,158 L848,156 L844,198 L798,200 L798,274 L744,274 Z" fill="url(#stoneGrad)" stroke="#2B2623" stroke-width="5" stroke-linejoin="round" />
+                    <path d="M754,92 L854,86 M754,104 L754,262" stroke="url(#stoneHighlight)" stroke-width="5" stroke-linecap="round" />
+                    <path d="M768,218 L784,224 M824,106 L818,118" stroke="#2B2623" stroke-width="2.5" stroke-linecap="round" opacity="0.6" />
+                </g>
+
+                <!-- Letter O (Top Right - Squirrel Climbing) -->
+                <g class="stone-letter" style="--hover-rot: 3deg;" filter="url(#sketchShadow)">
+                    <path d="M936,76 Q1024,74 1028,174 Q1026,272 938,274 Q852,272 850,174 Q850,78 936,76 Z" fill="url(#stoneGrad)" stroke="#2B2623" stroke-width="5" stroke-linejoin="round" />
+                    <path d="M938,128 Q974,128 974,174 Q972,222 938,222 Q902,220 902,174 Q902,128 938,128 Z" fill="#F6F0E2" stroke="#2B2623" stroke-width="4.5" stroke-linejoin="round" />
+                    <path d="M884,104 Q936,84 988,106" stroke="url(#stoneHighlight)" stroke-width="6" stroke-linecap="round" fill="none" />
+                </g>
+
+                <!-- BOTTOM ROW: L - I - O -->
+
+                <!-- Letter L -->
+                <g class="stone-letter" style="--hover-rot: -1.5deg;" filter="url(#sketchShadow)">
+                    <path d="M622,256 L684,252 L682,340 L748,338 L746,390 L618,390 Z" fill="url(#stoneGrad)" stroke="#2B2623" stroke-width="5" stroke-linejoin="round" />
+                    <path d="M634,268 L634,378" stroke="url(#stoneHighlight)" stroke-width="5" stroke-linecap="round" />
+                    <polygon points="598,358 608,354 606,364" fill="#B7AEA8" stroke="#2B2623" stroke-width="2.5" />
+                    <polygon points="586,378 594,374 592,383" fill="#B7AEA8" stroke="#2B2623" stroke-width="2.5" />
+                </g>
+
+                <!-- Letter I -->
+                <g class="stone-letter" style="--hover-rot: 2deg;" filter="url(#sketchShadow)">
+                    <path d="M768,264 L824,262 L826,390 L768,390 Z" fill="url(#stoneGrad)" stroke="#2B2623" stroke-width="5" stroke-linejoin="round" />
+                    <path d="M778,274 L814,274" stroke="url(#stoneHighlight)" stroke-width="5" stroke-linecap="round" />
+                    <path d="M784,328 L802,332" stroke="#2B2623" stroke-width="2.5" stroke-linecap="round" opacity="0.6" />
+                </g>
+
+                <!-- Letter O (Bottom Right) -->
+                <g class="stone-letter" style="--hover-rot: -2deg;" filter="url(#sketchShadow)">
+                    <path d="M936,266 Q1038,264 1038,328 Q1038,392 938,392 Q836,392 836,328 Q836,266 936,266 Z" fill="url(#stoneGrad)" stroke="#2B2623" stroke-width="5" stroke-linejoin="round" />
+                    <path d="M936,308 Q978,308 978,328 Q978,348 936,348 Q894,348 894,328 Q894,308 936,308 Z" fill="#F6F0E2" stroke="#2B2623" stroke-width="4.5" stroke-linejoin="round" />
+                    <path d="M876,288 Q936,272 996,288" stroke="url(#stoneHighlight)" stroke-width="5" stroke-linecap="round" fill="none" />
+                </g>
+
+                <!-- VINES & LEAVES -->
+                <g class="vine-sway" stroke="#6E9A38" stroke-width="3.5" stroke-linecap="round" fill="none">
+                    <path d="M236,258 Q250,240 248,215 Q244,185 268,175 Q292,165 288,136" />
+                    <path d="M244,244 Q232,242 228,232 Q240,232 246,240" fill="#8BB94A" stroke-width="2" />
+                    <path d="M249,218 Q262,216 266,206 Q254,206 248,214" fill="#8BB94A" stroke-width="2" />
+                    <path d="M272,174 Q266,160 274,154 Q278,166 274,174" fill="#8BB94A" stroke-width="2" />
+
+                    <path d="M402,88 Q438,62 468,94 Q496,122 528,118 Q562,114 606,104 Q634,96 648,116" />
+                    <path d="M422,74 Q414,60 426,56 Q430,68 424,74" fill="#8BB94A" stroke-width="2" />
+                    <path d="M468,94 Q460,108 452,102 Q456,92 466,92" fill="#8BB94A" stroke-width="2" />
+                    <path d="M518,118 Q524,132 512,134 Q510,122 518,118" fill="#8BB94A" stroke-width="2" />
+                    <path d="M578,110 Q588,96 594,106 Q586,114 578,110" fill="#8BB94A" stroke-width="2" />
+                    <path d="M622,102 Q628,86 638,94 Q630,102 622,102" fill="#8BB94A" stroke-width="2" />
+
+                    <path d="M388,246 Q418,284 446,262" />
+                    <path d="M412,268 Q404,282 414,286 Q420,276 414,268" fill="#8BB94A" stroke-width="2" />
+                </g>
+
+                <!-- DESIGNER CHARACTER (Lying down holding up P & O) -->
+                <g class="girl-group">
+                    <path d="M168,358 Q134,352 108,370 Q86,386 66,388 Q92,396 126,396 Q156,398 184,394 Q202,392 222,388 Z" fill="#3B251B" stroke="#2B2623" stroke-width="3.5" stroke-linejoin="round" />
+                    <path d="M244,344 Q256,316 266,294 L288,280 Q298,274 306,274 L308,288 L282,306 Q268,334 260,352 Z" fill="#F0B5A5" stroke="#2B2623" stroke-width="3.5" stroke-linejoin="round" />
+                    <path d="M196,350 Q168,324 142,294 L126,282 Q122,276 130,272 L154,286 Q180,312 208,338 Z" fill="#F4C2B3" stroke="#2B2623" stroke-width="3.5" stroke-linejoin="round" />
+                    <path d="M312,356 Q378,314 422,284 Q456,264 476,296 L520,362 L486,382 L448,328 Q418,352 368,386 Q336,404 312,392 Z" fill="#2A3142" stroke="#2B2623" stroke-width="4" stroke-linejoin="round" />
+                    <path d="M484,380 L526,356 Q558,348 564,370 Q568,388 532,392 L488,392 Z" fill="#8C5F34" stroke="#2B2623" stroke-width="4" stroke-linejoin="round" />
+                    <path d="M204,356 Q236,334 274,346 L316,354 Q324,374 316,392 L212,392 Q196,380 204,356 Z" fill="#D5577B" stroke="#2B2623" stroke-width="4" stroke-linejoin="round" />
+                    <path d="M212,358 L236,348 L244,368 L220,378 Z" fill="#E3688B" stroke="#2B2623" stroke-width="3" stroke-linejoin="round" />
+                    <circle cx="182" cy="360" r="24" fill="#F4C2B3" stroke="#2B2623" stroke-width="3.5" />
+                    <path d="M160,364 Q154,340 176,334 Q194,332 204,346 Q186,342 174,354 Z" fill="#3B251B" stroke="#2B2623" stroke-width="3" stroke-linejoin="round" />
+                    <circle cx="186" cy="356" r="7" fill="none" stroke="#B4461B" stroke-width="2.5" />
+                    <path d="M174,356 L179,356" stroke="#B4461B" stroke-width="2.5" />
+                    <circle cx="196" cy="365" r="3.5" fill="#E37C80" opacity="0.7" />
+                    <path d="M192,371 Q198,374 202,369" fill="none" stroke="#2B2623" stroke-width="2" stroke-linecap="round" />
+                </g>
+
+                <!-- ACORNS on the grass -->
+                <g transform="translate(274, 382)">
+                    <path d="M0,4 Q6,-6 14,2 Q12,14 4,14 Q-2,12 0,4 Z" fill="#D9822B" stroke="#2B2623" stroke-width="2.5" />
+                    <path d="M-2,2 Q6,-8 16,0" fill="#5C3A21" stroke="#2B2623" stroke-width="2.5" stroke-linecap="round" />
+                </g>
+                <g transform="translate(298, 376) rotate(28)">
+                    <path d="M0,4 Q6,-6 14,2 Q12,14 4,14 Q-2,12 0,4 Z" fill="#D9822B" stroke="#2B2623" stroke-width="2.5" />
+                    <path d="M-2,2 Q6,-8 16,0" fill="#5C3A21" stroke="#2B2623" stroke-width="2.5" stroke-linecap="round" />
+                </g>
+
+                <!-- SQUIRREL (Right side climbing the O) -->
+                <g class="squirrel-group">
+                    <path class="squirrel-tail" d="M892,238 Q842,240 822,198 Q806,158 836,132 Q866,108 886,136 Q864,136 858,158 Q854,182 882,198 Q896,206 902,222 Z" fill="url(#squirrelGrad)" stroke="#2B2623" stroke-width="3.5" stroke-linejoin="round" />
+                    <path class="squirrel-tail" d="M838,144 Q824,166 842,198" fill="none" stroke="#F0A574" stroke-width="2.5" stroke-linecap="round" opacity="0.6" />
+                    <path d="M966,244 Q986,216 998,214 Q1022,216 1016,246 Q1010,270 982,272 L958,270 Z" fill="url(#squirrelGrad)" stroke="#2B2623" stroke-width="3.5" stroke-linejoin="round" />
+                    <path d="M998,176 Q1026,174 1030,198 Q1032,216 1010,218 Q992,218 990,196 Q988,180 998,176 Z" fill="url(#squirrelGrad)" stroke="#2B2623" stroke-width="3.5" stroke-linejoin="round" />
+                    <path d="M1002,178 L998,158 L1012,172 Z" fill="url(#squirrelGrad)" stroke="#2B2623" stroke-width="3" stroke-linejoin="round" />
+                    <path d="M1018,176 L1026,156 L1028,178 Z" fill="url(#squirrelGrad)" stroke="#2B2623" stroke-width="3" stroke-linejoin="round" />
+                    <path d="M992,208 L976,204 Q970,210 976,216 L992,218" fill="#D6622B" stroke="#2B2623" stroke-width="3" stroke-linejoin="round" />
+                    <path d="M982,232 L966,232 Q962,238 968,244 L984,244" fill="#D6622B" stroke="#2B2623" stroke-width="3" stroke-linejoin="round" />
+                    <circle cx="1012" cy="194" r="2.5" fill="#2B2623" />
+                    <circle cx="1024" cy="194" r="2.5" fill="#2B2623" />
+                    <circle cx="1019" cy="201" r="2.5" fill="#2B2623" />
+                </g>
+            </svg>
+        </section>
+
+        <!-- Bottom Categories Footer -->
+        <footer class="w-full flex flex-wrap justify-between items-center gap-4 sm:gap-6 pt-4 fade-up" style="animation-delay: 0.4s;">
+            <a href="#visual-design" class="category-link meta-text"><strong class="font-semibold text-[#8E514C]">Visual</strong> Design</a>
+            <a href="#illustration" class="category-link meta-text">Illustration</a>
+            <a href="#graphic-design" class="category-link meta-text"><strong class="font-semibold text-[#8E514C]">Graphic</strong> Design</a>
+            <a href="#brand-identity" class="category-link meta-text"><strong class="font-semibold text-[#8E514C]">Brand</strong> Identity</a>
+            <a href="#ui-ux-design" class="category-link meta-text"><strong class="font-semibold text-[#8E514C]">UI/UX</strong> Design</a>
+        </footer>
+
+    </main>
+
+    <!-- Custom Non-Blocking Toast Message Box -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-[#8E514C] text-[#F6F0E2] px-5 py-2.5 rounded-full text-sm font-medium shadow-lg opacity-0 pointer-events-none transition-all duration-300 z-50">
+        Category selected
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="code.js"></script>
 </body>
 </html>
